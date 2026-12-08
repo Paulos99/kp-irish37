@@ -353,3 +353,17 @@ section{position:relative}
   .pg-pair{grid-template-columns:1fr;gap:26px}
   .pg-phone{width:74%;margin:0 auto}
 }
+
+/* final: phone + call */
+.final-phone{display:inline-block;margin-top:34px;font-family:"Alumni Sans";font-weight:700;font-size:clamp(52px,5.6vw,96px);line-height:.9;color:var(--cream);text-decoration:none;letter-spacing:.005em}
+.final-phone:hover{color:var(--brass-lt)}
+.final-actions{display:flex;gap:16px;align-items:stretch;margin-top:30px}
+.final-actions .tg-btn{margin-top:0}
+.call-btn{display:inline-flex;align-items:center;justify-content:center;padding:18px 40px;border-radius:999px;border:1.5px solid rgba(239,230,210,.55);color:var(--cream);text-decoration:none;font-weight:700;font-size:20px;transition:background .25s,border-color .25s}
+.call-btn:hover{background:rgba(239,230,210,.1);border-color:var(--cream)}
+@media (max-width:760px){
+  .final-phone{font-size:clamp(50px,15vw,68px);margin-top:26px}
+  .final-actions{flex-direction:column;gap:12px;margin-top:24px}
+  .final-actions .tg-btn,.call-btn{width:100%}
+  .call-btn{padding:14px 22px;font-size:18px;min-height:74px}
+}
