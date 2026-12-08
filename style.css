@@ -370,7 +370,7 @@ section{position:relative}
 
 /* SMM Sfera branding + contacts */
 .bar-agency{display:flex;align-items:center;gap:12px;color:var(--cream)}
-.bar-agency img{width:128px;height:128px}
+.bar-agency img{width:auto;height:149px}
 .bar-agency span{font-family:"Alumni Sans";font-weight:700;font-size:30px;white-space:nowrap;line-height:.9;letter-spacing:.01em}
 .final-links{display:flex;flex-wrap:nowrap;justify-content:flex-end;gap:8px 28px;margin-top:26px;font-size:17px}
 .final-links a{color:#d6cdb9;text-decoration:none;border-bottom:1px solid rgba(239,230,210,.35);padding-bottom:2px}
@@ -380,15 +380,25 @@ section{position:relative}
 .final-agency span{font-family:"Alumni Sans";font-weight:700;font-size:34px;line-height:1;color:var(--cream)}
 @media (max-width:760px){
   .bar-agency{gap:8px}
-  .bar-agency img{width:92px;height:92px}
+  .bar-agency img{width:auto;height:108px}
   .bar-agency span{font-size:18px}
   .final-links{flex-wrap:wrap;justify-content:flex-start;font-size:16px;gap:8px 20px;margin-top:22px}
   .final-agency{margin-top:28px}
   .final-agency img{width:60px;height:60px}
   .final-agency span{font-size:30px}
 }
-@media (max-width:374px){
-  .bar-agency{gap:0}
-  .bar-agency img{margin-left:-5px}
-  .bar-agency span{font-size:16px}
+@media (max-width:760px){
+  .bar-agency{position:relative;gap:0}
+  .bar-agency img{margin-left:0}
+  .bar-agency span{position:absolute;right:0;bottom:calc(100% + 6px);font-size:17px}
+}
+/* floating CTA to final block */
+.tg-float{display:flex;align-items:center;justify-content:center;gap:10px;width:auto;height:60px;padding:0 26px 0 20px;border-radius:999px;color:#17120a;text-decoration:none;white-space:nowrap}
+.tg-float svg{width:24px;height:24px;margin-left:0;flex:none}
+.tg-float span{font-family:"Onest",sans-serif;font-weight:600;font-size:17px;line-height:1;letter-spacing:.005em}
+@media (max-width:760px){
+  .tg-float{left:50%;right:auto;transform:translateX(-50%);height:54px;padding:0 22px 0 18px;gap:9px;bottom:calc(16px + env(safe-area-inset-bottom))}
+  .tg-float.hide{transform:translateX(-50%) scale(.8)}
+  .tg-float svg{width:22px;height:22px}
+  .tg-float span{font-size:16px}
 }
