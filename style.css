@@ -370,8 +370,8 @@ section{position:relative}
 
 /* SMM Sfera branding + contacts */
 .bar-agency{display:flex;align-items:center;gap:12px;color:var(--cream)}
-.bar-agency img{width:64px;height:64px}
-.bar-agency span{font-family:"Alumni Sans";font-weight:700;font-size:24px;line-height:.9;letter-spacing:.01em}
+.bar-agency img{width:128px;height:128px}
+.bar-agency span{font-family:"Alumni Sans";font-weight:700;font-size:30px;white-space:nowrap;line-height:.9;letter-spacing:.01em}
 .final-links{display:flex;flex-wrap:nowrap;justify-content:flex-end;gap:8px 28px;margin-top:26px;font-size:17px}
 .final-links a{color:#d6cdb9;text-decoration:none;border-bottom:1px solid rgba(239,230,210,.35);padding-bottom:2px}
 .final-links a:hover{color:var(--brass-lt);border-color:var(--brass-lt)}
@@ -380,10 +380,15 @@ section{position:relative}
 .final-agency span{font-family:"Alumni Sans";font-weight:700;font-size:34px;line-height:1;color:var(--cream)}
 @media (max-width:760px){
   .bar-agency{gap:8px}
-  .bar-agency img{width:46px;height:46px}
+  .bar-agency img{width:92px;height:92px}
   .bar-agency span{font-size:18px}
   .final-links{flex-wrap:wrap;justify-content:flex-start;font-size:16px;gap:8px 20px;margin-top:22px}
   .final-agency{margin-top:28px}
   .final-agency img{width:60px;height:60px}
   .final-agency span{font-size:30px}
+}
+@media (max-width:374px){
+  .bar-agency{gap:0}
+  .bar-agency img{margin-left:-5px}
+  .bar-agency span{font-size:16px}
 }
