@@ -6,7 +6,14 @@ document.documentElement.classList.add('js');
 
   // before/after slider
   var cmp=document.querySelector('.compare');
-  if(cmp){var r=cmp.querySelector('.c-range');r.addEventListener('input',function(){cmp.style.setProperty('--pos',r.value+'%')})}
+  if(cmp){var r=cmp.querySelector('.c-range');var setp=function(v){v=Math.max(0,Math.min(100,v));r.value=v;cmp.style.setProperty('--pos',v+'%')};
+  r.addEventListener('input',function(){setp(parseFloat(r.value))});
+  var drag=false,pid=null;
+  var at=function(e){var b=cmp.getBoundingClientRect();setp((e.clientX-b.left)/b.width*100)};
+  cmp.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'&&e.button!==0)return;drag=true;pid=e.pointerId;try{cmp.setPointerCapture(pid)}catch(x){}e.preventDefault();at(e)});
+  cmp.addEventListener('pointermove',function(e){if(drag){e.preventDefault();at(e)}});
+  var end=function(){drag=false};
+  cmp.addEventListener('pointerup',end);cmp.addEventListener('pointercancel',end);}
 
   // mobile toggle
   var seg=document.querySelector('.seg'),ph=document.querySelector('.ba-mob .phone');

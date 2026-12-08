@@ -88,7 +88,7 @@ section{position:relative}
 .compare{position:relative;aspect-ratio:16/10;max-width:min(100%,calc((100svh - 60px) * 1.6));margin-inline:auto;border-radius:16px;overflow:hidden;box-shadow:0 60px 120px -50px #000,0 0 0 1px rgba(255,255,255,.08);user-select:none;touch-action:pan-y}
 .compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
 .c-old{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
-.c-handle{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:var(--neon);box-shadow:0 0 18px 2px rgba(255,95,51,.6);pointer-events:none}
+.c-handle{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:var(--neon);box-shadow:0 0 18px 2px rgba(255,95,51,.6);pointer-events:none;z-index:5}
 .c-handle span{position:absolute;top:50%;left:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--night);border:2px solid var(--neon);box-shadow:0 0 24px rgba(255,95,51,.45)}
 .c-handle span::before,.c-handle span::after{content:"";position:absolute;top:50%;width:9px;height:9px;border-top:2px solid var(--cream);border-left:2px solid var(--cream)}
 .c-handle span::before{left:14px;transform:translateY(-50%) rotate(-45deg)}
