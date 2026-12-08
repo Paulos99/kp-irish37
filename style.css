@@ -325,3 +325,6 @@ section{position:relative}
   .cmp-table td+td{margin-top:12px;padding:12px 14px;border-radius:12px;background:rgba(241,90,41,.12);color:var(--cream);font-weight:500}
   .cmp-table td+td::before{color:var(--brass-lt)}
 }
+
+.cap-mob{display:none}
+@media (max-width:760px){.cap-mob{display:block}}
