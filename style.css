@@ -328,3 +328,9 @@ section{position:relative}
 
 .cap-mob{display:none}
 @media (max-width:760px){.cap-mob{display:block}}
+
+/* mobile: заголовки не выходят за край */
+@media (max-width:760px){
+  .big,.why .big{max-width:none;font-size:clamp(40px,13vw,54px)}
+  .issue h3{max-width:none;font-size:clamp(36px,11vw,46px)}
+}
