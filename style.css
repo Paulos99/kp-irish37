@@ -335,3 +335,19 @@ section{position:relative}
   .big,.why .big{max-width:none;font-size:clamp(40px,13vw,54px)}
   .issue h3{max-width:none;font-size:clamp(36px,11vw,46px)}
 }
+
+/* MENU & AFISHA PAGES */
+.pages{padding-top:clamp(40px,5vw,90px);padding-bottom:clamp(60px,8vw,120px)}
+.pages-head{margin-bottom:clamp(36px,4vw,64px)}
+.pg-row{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:start}
+.pg-row+.pg-row{margin-top:clamp(48px,6vw,96px)}
+.pg-name{font-family:"Alumni Sans";font-weight:700;font-size:clamp(44px,4.4vw,76px);line-height:.9;color:var(--brass)}
+.pg-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:clamp(20px,3vw,48px);align-items:end}
+.pg-pair .browser img{display:block;width:100%;height:auto}
+.pg-phone{width:100%}
+@media (max-width:760px){
+  .pg-row{grid-template-columns:1fr;gap:18px}
+  .pg-name{font-size:52px}
+  .pg-pair{grid-template-columns:1fr;gap:26px}
+  .pg-phone{width:74%;margin:0 auto}
+}
